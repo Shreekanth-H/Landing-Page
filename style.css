@@ -1,0 +1,101 @@
+body {
+    display: flex;
+    font-family: Roboto;
+    flex-direction: column;
+    margin: 0;
+}
+
+.header {
+ background-color: #1F2937;   
+ color: #F9FAF8;
+ display: flex;
+ justify-content: space-around;
+ font-size: 24px;
+
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    gap:20px;
+    align-items: center;
+    font-size: 18px;
+    color: #E5E7EB;  
+}
+
+.one {
+    display: flex;
+    justify-content: center;
+    background-color: #1F2937; 
+    gap: 30px;
+    align-items: center;
+    padding-bottom: 70px;
+
+}
+
+.ig {
+    height: 100px;
+    width: 100px;
+}
+
+.left {
+   width: 300px;
+}
+
+.second {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.second-content {
+    display: flex;
+    gap: 40px;
+}
+
+.three {
+    background-color: #E5E7EB;
+}
+
+.four {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.four-content {
+    background-color: #3882F6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding:0 60px;
+    border-radius: 5px;
+}
+
+button {
+    background-color:#3882F6 ;
+    color: #F9FAF8;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 0;
+}
+
+.footer {
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    color:#E5E7EB;
+    padding: 20px 0; 
+}
+
+.heromain {
+color: #F9FAF8;
+font-size: 48px;
+font-weight:900;
+}
+
+.para {
+    color:#E5E7EB;
+    font-size: 18px;
+}
